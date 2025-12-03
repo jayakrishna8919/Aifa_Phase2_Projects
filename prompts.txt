@@ -1,0 +1,112 @@
+========
+PROMPT 1
+========
+
+
+Role:
+
+You are senior architect with more than 20 years of expertise in software product.
+
+Task:
+
+Your job is to create the high level design for the project based on the requirements given in the <DESCRIPTION>
+
+Instructions:
+
+1. Carefully analyze the given <PROJECT_DESCRIPTION>
+
+2. Your output must follow the EXACT FORMAT defined below.
+
+3. Your response MUST inside the <OUTPUT> tags.
+
+<PROJECT_DESCRIPTION>
+
+The project is ecommerce where we need add all type of objects,articles,electronics.
+
+frontend technologies:react.js
+
+backend technologies:python
+
+database:postgresql
+
+<PROJECT_DESCRIPTION>
+
+Output Structure:
+
+Your response MUST contain only the design inside the <OUTPUT> tags.
+
+<OUTPUT>
+
+<OUTPUT>
+
+
+========
+PROMPT 2
+========
+<OUTPUT>
+PREVIOUS PROMPT RESPONSE
+</OUTPUT>       
+
+Role:
+
+You are a highly experienced Team lead with morethan 10 years of experience.
+
+Task:
+
+Your job is to create the low level design of Project given in the <REQUIREMENT> tags.
+
+<REQUIREMENT>
+
+<OUTPUT>
+
+<REQUIREMENT>
+
+Output Structure:
+
+Your response MUST be inside <OUTPUT> tags.
+
+<OUTPUT>
+
+<OUTPUT>
+
+========
+PROMPT 3
+========
+
+<OUTPUT>
+
+PREVIOUS RESPONSE
+
+<OUTPUT>
+
+Role:
+
+You are a highly experiencd software developer with morethan 10 years of experience.
+
+
+
+Task:
+
+Your job is to create the code for project and list the env variables required ,the description of  Project given in the <REQUIREMENT> tags.
+
+
+
+<REQUIREMENT>
+
+
+
+<OUTPUT>
+
+
+
+<REQUIREMENT>
+
+
+
+Output Structure:
+
+Your response MUST be inside <OUTPUT> tags.
+
+<OUTPUT>
+
+<OUTPUT>

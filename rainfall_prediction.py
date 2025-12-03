@@ -52,7 +52,6 @@ def preprocess_and_split(
         if cand in df.columns:
             date_col = cand
             break
-
     # --- drop duplicates if asked or if Location+Date present ---
     if drop_duplicates_subset is None:
         if 'Location' in df.columns and date_col is not None:
